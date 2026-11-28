@@ -42,7 +42,7 @@ jobs:
 
       - name: Run Kyverno Shift-Left Policy Test Suite (8 Positive & Negative Assertions)
         run: |
-          kyverno test policy-as-code/kyverno-test.yaml --detailed-results
+          kyverno test policy-as-code/ --detailed-results
 
   network-policy-and-siem-validation:
     name: Validate Zero-Trust NetworkPolicies & SIEM Telemetry Manifests
