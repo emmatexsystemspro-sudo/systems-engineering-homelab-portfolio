@@ -83,7 +83,7 @@ groups:
               to: 0
             datasourceUid: ag1od8hot5728f
             model:
-              expr: sum(count_over_time({job="governed-pg-mcp"} |= "blocked" [5m]))
+              expr: sum(count_over_time({job="governed-pg-mcp"} |~ "(?i)blocked" [5m]))
               queryType: instant
               refId: A
           - refId: B
